@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Follow-ups</h1><section class="panel">{% for t in rows %}<article><a href="/contact/{{ t.contact_id }}">{{ t.name }}</a><p>{{ t.body }} · {{ t.due }} · {{ 'Completed' if t.done else 'Pending' }}</p></article>{% else %}<p>No follow-ups.</p>{% endfor %}</section>{% endblock %}

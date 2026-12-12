@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Categories</h1><section class="panel"><form method="post" class="toolbar"><input type="hidden" name="csrf" value="{{ csrf }}"><input name="name" required placeholder="New category"><button>Add</button></form>{% for c in rows %}<p>{{ c.name }}</p>{% endfor %}</section>{% endblock %}
